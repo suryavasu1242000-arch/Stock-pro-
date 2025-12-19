@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Pro | Manual Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div id="authSection">
+            <h1 class="title">📦 Stock Pro</h1>
+            <div class="card">
+                <h3>Login</h3>
+                <input type="text" id="username" placeholder="Username (admin)">
+                <input type="password" id="password" placeholder="Password (1234)">
+                <button id="loginBtn">Login</button>
+                <button id="regBtn" class="sec-btn">Register New User</button>
+            </div>
+        </div>
+
+        <div id="mainSection" style="display:none;">
+            <header class="dashboard-header">
+                <span>User: <strong id="userDisp"></strong></span>
+                <button onclick="location.reload()" class="logout-btn">Logout</button>
+            </header>
+
+            <div class="card">
+                <h3>Manual Add Item</h3>
+                <div class="form-group">
+                    <input type="text" id="itemName" placeholder="Item Name (e.g. Pipe)">
+                    <input type="number" id="itemQty" placeholder="Quantity" value="1">
+                </div>
+                <button id="addBtn">Add to Inventory</button>
+            </div>
+
+            <div class="card">
+                <h3>Current Stock</h3>
+                <div class="table-header">
+                    <span>Item</span>
+                    <span class="text-center">Stock</span>
+                    <span class="text-center">Adjust</span>
+                    <span></span>
+                </div>
+                <ul id="itemList"></ul>
+                <button id="downloadExcel" class="excel-btn">📊 Download Excel Report</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

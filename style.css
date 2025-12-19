@@ -1,0 +1,78 @@
+:root {
+    --primary: #270cc2;
+    --bg: #4f7a86;
+    --card: #8a117a;
+    --text: #f8fafc;
+    --danger: #ef4444;
+    --excel: #1d6f42;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container { width: 100%; max-width: 500px; }
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+}
+
+.title { text-align: center; color: var(--primary); }
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #252129;
+    color: white;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.sec-btn { background: #2717bd; }
+.excel-btn { background: var(--excel); }
+.logout-btn { width: auto; background: var(--danger); padding: 5px 15px; margin: 0; }
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-header, #itemList li {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 40px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #8a2d1d;
+}
+
+#itemList { list-style: none; padding: 0; }
+
+.qty-controls { display: flex; gap: 5px; justify-content: center; }
+.adj-btn { width: 30px; height: 30px; padding: 0; margin: 0; display: flex; align-items: center; justify-content: center; }
+.text-center { text-align: center; }
